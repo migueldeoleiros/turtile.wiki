@@ -34,17 +34,20 @@ sudo pacman -S meson ninja gcc cmake pkgconf libxkbcommon libconfig json-c wayla
 **** On Ubuntu:
 Ubuntu's repositories may not provide the latest versions of certain libraries. To ensure compatibility, we build some dependencies from source. If you use ubuntu or other debian based distro you can check out the commands in the [CI build](https://github.com/migueldeoleiros/turtile/blob/master/.github/workflows/main.yml)
 
-*** 4. Configure the Project with Meson
+*** 3. Configure the Project with Meson
 Once dependencies are installed, configure the turtile project:
 
 #+begin_src shell
 meson setup build
 #+end_src
 
-*** 5. Build the Project
+*** 4. Build the Project
 Compile the project:
 
 #+begin_src shell
 meson compile -C build
 #+end_src
+
+You'll be left with a ~turtile~ and ~ttcli~ binaries inside the ~build~ directory
+
 
