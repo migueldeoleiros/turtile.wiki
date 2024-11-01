@@ -1,4 +1,3 @@
-* Build turtile
 ** Dependencies
 - wayland
 - wayland-protocols
