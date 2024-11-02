@@ -1,0 +1,6 @@
+Welcome to the turtile wiki!
+
+To get started we recommend reading the the next pages:
+- [[https://github.com/migueldeoleiros/turtile/wiki/Build-turtile][Build turtile]]: learn how to build turitle on your system, we recommend Arch Linux.
+- [[https://github.com/migueldeoleiros/turtile/wiki/CLI-usage][CLI usage]]: learn about *ttcli* and how to use it to control turtile
+- [[https://github.com/migueldeoleiros/turtile/wiki/Configuration][Configuration]]: learn about our configuration file and how to get started with your own
