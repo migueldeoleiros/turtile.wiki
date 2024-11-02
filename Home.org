@@ -1,4 +1,4 @@
-Welcome to the turtile wiki!
+*Welcome to the turtile wiki!*
 
 To get started we recommend reading the the next pages:
 - [[https://github.com/migueldeoleiros/turtile/wiki/Build-turtile][Build turtile]]: learn how to build turitle on your system, we recommend Arch Linux.
