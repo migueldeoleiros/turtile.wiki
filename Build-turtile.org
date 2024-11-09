@@ -18,7 +18,7 @@
 Start by cloning the project repository:
 
 #+begin_src shell
-git clone https://github.com/yourusername/turtile.git
+git clone https://github.com/migueldeoleiros/turtile.git
 cd turtile
 #+end_src
 
