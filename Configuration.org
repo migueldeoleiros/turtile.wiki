@@ -22,10 +22,10 @@ workspaces = (
 );
 
 keybinds = (
-  {mod = [], key = "escape", cmd = "./build/ttcli exit"},
-  {mod = ["alt"], key = "return", cmd = "kitty"},
+  {mod = [], key = "Escape", cmd = "./build/ttcli exit"},
+  {mod = ["alt"], key = "Return", cmd = "kitty"},
 
-  {mod = ["alt"], key = "tab", cmd = "./build/ttcli window cycle"},
+  {mod = ["alt"], key = "Tab", cmd = "./build/ttcli window cycle"},
   {mod = ["alt"], key = "q", cmd = "./build/ttcli window kill"},
 
   {mod = ["alt"], key = "1", cmd = "./build/ttcli workspace switch main"},
@@ -69,15 +69,15 @@ workspaces = (
 Defines keybindings for actions within the compositor, such as switching workspaces or launching applications. Each keybinding specifies a modifier (optional), a key, and a command to execute.
 
 Format: A list of objects, each containing:
-    mod: A list of modifier keys (e.g., mod4 for the "Super" key). Leave empty for no modifier.
-    key: The key to bind (e.g., "1").
-    cmd: The command to execute when the key combination is pressed, this can be any shell command.
+    - mod: A list of modifier keys (e.g., mod4 for the "Super" key). Leave empty for no modifier.
+    - key: The key to bind (e.g., "1"). It's important to capitalize the first letter of keys like "Escape"
+    - cmd: The command to execute when the key combination is pressed, this can be any shell command.
 
 #+begin_src conf
 keybinds = (
-  {mod = [], key = "escape", cmd = "./build/ttcli exit"}, 
-  {mod = ["alt"], key = "return", cmd = "kitty"},
-  {mod = ["alt"], key = "tab", cmd = "./build/ttcli window cycle"},
+  {mod = [], key = "Escape", cmd = "./build/ttcli exit"}, 
+  {mod = ["alt"], key = "Return", cmd = "kitty"},
+  {mod = ["alt"], key = "Tab", cmd = "./build/ttcli window cycle"},
 );
 #+end_src
 
