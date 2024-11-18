@@ -70,3 +70,11 @@ Usage: ~workspace switch <workspace_name>~
 
 Arguments:
     ~<workspace_name>~ Name of the workspace to switch to.
+*** window mtoggle
+Description: Sets a window as the master in the current workspace. Can target a specific window by ID or otherwise the currently focused window.
+If no window is specified and the current window is the next window in the stack will be set as the master instead.
+
+Usage: ~ttcli window mtoggle [<window_id>]~
+
+Arguments:
+    ~[<window_id>]~ (optional) ID of the window to set as master.
